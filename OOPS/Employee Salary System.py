@@ -23,6 +23,4 @@ class Manager(Employee):
         return self.salary+self.management_bonus
 emp=[Developer("Sachin",20,10000,1000),Designer("Ajay",19,4000,500),Manager("Vikram",30,7000,1000)]
 for employee in emp:
-    print(employee.name)
-    print(employee.age)
-    print(employee.calculateSalary())
+    print(employee.__class__)

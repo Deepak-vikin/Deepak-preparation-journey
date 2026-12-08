@@ -1,11 +1,15 @@
 class A:
     def show(self):
-        return "A"
-class B:
+        print("A")
+class B(A):
     def show(self):
-        return "B"
-class C(B,A):
+        print("B")
+        super().show()
+class C(A):
+    def show(self):
+        print("C")
+        super().show()
+class D(B,C):
     pass
-obj=C()
-print(obj.show())
-print(C.mro())
+obj=D()
+obj.show()

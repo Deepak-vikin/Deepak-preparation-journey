@@ -2,11 +2,9 @@ class Student:
     def __init__(self,name="Ajay",age=20):
         self.name=name
         self.age=age
+    def __init__(self):
+        self.name="Deepak"
+        self.age=18
 
-obj=Student()
-obj234=Student()
-obj233=Student()
-obj21=Student()
-obj2=Student()
-obj5=Student()
+obj=Student("Deepak",19)
 print(obj.age)

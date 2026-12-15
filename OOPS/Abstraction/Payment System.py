@@ -2,12 +2,11 @@ from abc import ABC,abstractmethod
 
 class Payment(ABC):
     @abstractmethod
-    def pay(self,amount):
+    def pay(self):
         pass
 
-class UPI():
-    def pay(self,amount):
-        print(f"Payed {amount} using UPI")
+class UPI(Payment):
+    pass
 
 class CreditCard(Payment):
     def pay(self,amount):
@@ -22,4 +21,3 @@ obj1.pay(100)
 obj2=CreditCard()
 obj2.pay(100)
 obj3=UPI()
-obj3.pay(100)
